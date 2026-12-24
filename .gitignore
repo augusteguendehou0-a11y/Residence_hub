@@ -1,0 +1,13 @@
+# Local credentials and environment
+.env
+.my.cnf
+
+# Database dumps and logs
+*.dump
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
